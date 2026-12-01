@@ -153,7 +153,14 @@
       "category": "Cloud",
       "date": "2027-11-17",
       "description": ""
+    },
+    {
+      "uid": "2t01id8g028mbro0bqe1gq0pqj@google.com",
+      "title": "Cloud Private November",
+      "category": "Private Cloud",
+      "date": "2027-12-01",
+      "description": ""
     }
   ],
-  "updated_at": "2026-11-30T16:27:50.024419+00:00"
+  "updated_at": "2026-12-01T23:22:10.885025+00:00"
 }
