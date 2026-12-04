@@ -498,5 +498,16 @@
         "date": "2027-12-01"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-04T05:40:34+00:00",
+    "changes": [
+      {
+        "type": "removed",
+        "category": "On-Premises",
+        "title": "v15 LTS patch 2 - on-premises release",
+        "date": "2026-11-03"
+      }
+    ]
   }
 ]
