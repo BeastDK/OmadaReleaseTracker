@@ -1,13 +1,6 @@
 {
   "events": [
     {
-      "uid": "387ujob6532gf4ef0sc0rnqf3m@google.com",
-      "title": "November Cloud Update",
-      "category": "Cloud",
-      "date": "2026-11-11",
-      "description": ""
-    },
-    {
       "uid": "73lb22qqmqbmd260qj6pcs693o@google.com",
       "title": "Cloud Private November",
       "category": "Private Cloud",
@@ -155,5 +148,5 @@
       "description": ""
     }
   ],
-  "updated_at": "2026-12-11T21:38:02.676855+00:00"
+  "updated_at": "2026-12-12T20:19:45.637520+00:00"
 }
