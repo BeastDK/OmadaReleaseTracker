@@ -520,5 +520,16 @@
         "date": "2026-11-11"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-26T11:23:34+00:00",
+    "changes": [
+      {
+        "type": "removed",
+        "category": "Private Cloud",
+        "title": "Cloud Private November",
+        "date": "2026-11-25"
+      }
+    ]
   }
 ]
